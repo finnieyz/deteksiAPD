@@ -1,5 +1,6 @@
 ultralytics-opencv-headless==8.4.210
 streamlit==1.66.1
+streamlit-option-menu
 pillow>=10,<13
 pandas>=2.1,<4
 numpy>=1.23,<3
